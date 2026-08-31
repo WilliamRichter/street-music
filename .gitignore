@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Input videos
+input/*.mp4
+input/*.mov
+
+# Generated outputs
+output/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
