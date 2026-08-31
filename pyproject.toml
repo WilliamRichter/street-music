@@ -5,7 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "lap>=0.5.13",
     "numpy>=2.5.2",
     "opencv-python>=5.0.0.93",
+    "pygame>=2.6.1",
     "ultralytics>=8.4.137",
 ]
